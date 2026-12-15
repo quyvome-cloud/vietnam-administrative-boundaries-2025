@@ -1,0 +1,7 @@
+# Local GeoPackage of all communes is about 113 MB, above GitHub's 100 MB file limit.
+# Rebuild it with: python scripts/build_processed.py
+data/processed/communes.gpkg
+
+__pycache__/
+*.pyc
+.venv/
